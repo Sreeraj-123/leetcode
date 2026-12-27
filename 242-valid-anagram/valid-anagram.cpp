@@ -4,7 +4,6 @@ public:
         if(s.length()!=t.length()){
             return false;
         }
-        int pos=-1;
         vector<int> count(26,0);
         for(int i=0;i<s.length();i++){
             count[s[i]-'a']++;
