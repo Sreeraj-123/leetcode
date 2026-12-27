@@ -4,10 +4,13 @@ public:
         if(s.length()!=t.length()){
             return false;
         }
+        int pos=-1;
         vector<int> count(26,0);
         for(int i=0;i<s.length();i++){
-            count[s[i]-'a']++;
-            count[t[i]-'a']--;
+            pos=s[i]-'a';
+            count[pos]++;
+            pos=t[i]-'a';
+            count[pos]--;
         }
         for(int i=0;i<26;i++){
             if(count[i]!=0){
